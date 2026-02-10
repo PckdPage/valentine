@@ -91,7 +91,7 @@ export default function Page() {
               className="success-gif"
             />
             <div className="success-message my-4 text-4xl font-bold">
-              WOOOOOOO!!! I love you pookie!! ;))
+              a win is a wiinnnnn ;))
             </div>
           </div>
         ) : (
