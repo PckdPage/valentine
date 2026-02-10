@@ -1,9 +1,10 @@
 {
-  "name": "will-you-be-my-valentine",
-  "homepage": "https://saurabhnemade.github.io/will-you-be-my-valentine",
+  "name": "my-valentine-website",
   "private": true,
-  "version": "0.0.1",
+  "version": "1.0.0",
   "type": "module",
+  "author": "Samyek M. Thdr",
+  "description": "A romantic Valentine's Day website for someone special 💕",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",

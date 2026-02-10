@@ -1,48 +1,39 @@
-# Will you be my valentine?
+# Will You Be My Valentine? 💕
 
-**Valentine Page Creator**: https://i143.xyz/create
+A romantic Valentine's Day website to make your special someone smile!
 
+## Demo
+Try it out: Open `index.html` in your browser after running the development server.
 
-## Custom Templates
-Click on the template of your choice, and create your valentine pages under 1 minute. : https://i143.xyz/templates
+## Description
+This is a fun, interactive Valentine's Day project designed to bring joy and romance to your special person! 
+The website features a playful "Will you be my Valentine?" question with adorable responses.
 
-- **100% Free**. 🆓
-- Easy to Use. **No Codeing** required. 🎉
-- With **custom subdomain** of your choice (Obviously not claimed by anyone else). 🌍
-- With **custom texts** of your choice. 💬
-- With **custom images** of your choice. 👩‍❤️‍👨
-- With **40 Beautiful** templates to start from. 🤩
+## Features
+- 💖 Beautiful romantic design with floating hearts
+- ✨ Smooth animations and transitions
+- 🎨 Lovely gradient backgrounds
+- 💬 Custom response messages
+- 📱 Fully responsive design
 
-
-# Demo
-Github Pages : https://saurabhnemade.github.io/will-you-be-my-valentine/
-
-
-# Description
-This is a fun project for valentines day to bring smile on face of your special person!!
-
-This project is inspired from
-https://gist.github.com/tnarla/0c09a11fea366145ba684fe6ebf578c5 & https://www.tiktok.com/@mewtru/video/7331131143112166698
-
-# How to start
-```
+## How to Start
+```bash
 npm install -g pnpm
 pnpm i
 pnpm run dev
 ```
 
-# Preview
-
-![image description](demo.gif)
-
-
-# How to deploy it
-```
-pnpm run deploy
+## How to Build
+```bash
+pnpm run build
 ```
 
-# Reporting Issues
+## Tech Stack
+- React + TypeScript
+- Vite
+- TailwindCSS
+- Love & Care ❤️
 
-You can report issues directly at saurabh@agnt.dev
+---
 
-Made with ❤️ in Berlin!
+Made with 💕 for someone special!
